@@ -12,6 +12,6 @@
     "license": "BSD-3-Clause",
     "dependencies": {
         "@playwright/test": "1.57.0",
-        "rimraf": "^6.1.2"
+        "rimraf": "^6.1.4"
     }
 }
